@@ -34,6 +34,8 @@ build/
 
 # LinkedIn session
 session.json
+**/session.json
+application.properties
 
 # Local secrets
 .env
